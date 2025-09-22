@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gestor de Tareas</title>
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: { display: ['Poppins', 'ui-sans-serif', 'system-ui'] },
+            colors: {
+              brand: {
+                DEFAULT: '#ec4899',     /* rose-500 */
+                light:  '#f472b6',      /* pink-400 */
+                dark:   '#be185d'       /* rose-700 */
+              },
+              accent:  '#a78bfa',        /* violet-400 */
+              soft:    '#fce7f3'         /* pink-100 */
+            }
+          }
+        }
+      }
+    </script>
+
+    <!-- Fuente -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  </head>
+
+  <body class="bg-gradient-to-br from-soft to-white text-slate-900 min-h-screen font-display">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
